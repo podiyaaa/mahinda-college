@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		92CCBAC32E51E17A00CBFCCE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 92CCBAAA2E51E17800CBFCCE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 92CCBAB12E51E17800CBFCCE;
+			remoteInfo = "Mahinda College";
+		};
+		92CCBACD2E51E17A00CBFCCE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 92CCBAAA2E51E17800CBFCCE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 92CCBAB12E51E17800CBFCCE;
+			remoteInfo = "Mahinda College";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		92CCBAB22E51E17800CBFCCE /* Mahinda College.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Mahinda College.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		92CCBAC22E51E17A00CBFCCE /* Mahinda CollegeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Mahinda CollegeTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		92CCBACC2E51E17A00CBFCCE /* Mahinda CollegeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Mahinda CollegeUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		92CCBAB42E51E17800CBFCCE /* Mahinda College */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Mahinda College";
+			sourceTree = "<group>";
+		};
+		92CCBAC52E51E17A00CBFCCE /* Mahinda CollegeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Mahinda CollegeTests";
+			sourceTree = "<group>";
+		};
+		92CCBACF2E51E17A00CBFCCE /* Mahinda CollegeUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Mahinda CollegeUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		92CCBAAF2E51E17800CBFCCE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92CCBABF2E51E17A00CBFCCE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92CCBAC92E51E17A00CBFCCE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		92CCBAA92E51E17800CBFCCE = {
+			isa = PBXGroup;
+			children = (
+				92CCBAB42E51E17800CBFCCE /* Mahinda College */,
+				92CCBAC52E51E17A00CBFCCE /* Mahinda CollegeTests */,
+				92CCBACF2E51E17A00CBFCCE /* Mahinda CollegeUITests */,
+				92CCBAB32E51E17800CBFCCE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		92CCBAB32E51E17800CBFCCE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				92CCBAB22E51E17800CBFCCE /* Mahinda College.app */,
+				92CCBAC22E51E17A00CBFCCE /* Mahinda CollegeTests.xctest */,
+				92CCBACC2E51E17A00CBFCCE /* Mahinda CollegeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		92CCBAB12E51E17800CBFCCE /* Mahinda College */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 92CCBAD62E51E17A00CBFCCE /* Build configuration list for PBXNativeTarget "Mahinda College" */;
+			buildPhases = (
+				92CCBAAE2E51E17800CBFCCE /* Sources */,
+				92CCBAAF2E51E17800CBFCCE /* Frameworks */,
+				92CCBAB02E51E17800CBFCCE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				92CCBAB42E51E17800CBFCCE /* Mahinda College */,
+			);
+			name = "Mahinda College";
+			packageProductDependencies = (
+			);
+			productName = "Mahinda College";
+			productReference = 92CCBAB22E51E17800CBFCCE /* Mahinda College.app */;
+			productType = "com.apple.product-type.application";
+		};
+		92CCBAC12E51E17A00CBFCCE /* Mahinda CollegeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 92CCBAD92E51E17A00CBFCCE /* Build configuration list for PBXNativeTarget "Mahinda CollegeTests" */;
+			buildPhases = (
+				92CCBABE2E51E17A00CBFCCE /* Sources */,
+				92CCBABF2E51E17A00CBFCCE /* Frameworks */,
+				92CCBAC02E51E17A00CBFCCE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				92CCBAC42E51E17A00CBFCCE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				92CCBAC52E51E17A00CBFCCE /* Mahinda CollegeTests */,
+			);
+			name = "Mahinda CollegeTests";
+			packageProductDependencies = (
+			);
+			productName = "Mahinda CollegeTests";
+			productReference = 92CCBAC22E51E17A00CBFCCE /* Mahinda CollegeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		92CCBACB2E51E17A00CBFCCE /* Mahinda CollegeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 92CCBADC2E51E17A00CBFCCE /* Build configuration list for PBXNativeTarget "Mahinda CollegeUITests" */;
+			buildPhases = (
+				92CCBAC82E51E17A00CBFCCE /* Sources */,
+				92CCBAC92E51E17A00CBFCCE /* Frameworks */,
+				92CCBACA2E51E17A00CBFCCE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				92CCBACE2E51E17A00CBFCCE /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				92CCBACF2E51E17A00CBFCCE /* Mahinda CollegeUITests */,
+			);
+			name = "Mahinda CollegeUITests";
+			packageProductDependencies = (
+			);
+			productName = "Mahinda CollegeUITests";
+			productReference = 92CCBACC2E51E17A00CBFCCE /* Mahinda CollegeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		92CCBAAA2E51E17800CBFCCE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					92CCBAB12E51E17800CBFCCE = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					92CCBAC12E51E17A00CBFCCE = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 92CCBAB12E51E17800CBFCCE;
+					};
+					92CCBACB2E51E17A00CBFCCE = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 92CCBAB12E51E17800CBFCCE;
+					};
+				};
+			};
+			buildConfigurationList = 92CCBAAD2E51E17800CBFCCE /* Build configuration list for PBXProject "Mahinda College" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 92CCBAA92E51E17800CBFCCE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 92CCBAB32E51E17800CBFCCE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				92CCBAB12E51E17800CBFCCE /* Mahinda College */,
+				92CCBAC12E51E17A00CBFCCE /* Mahinda CollegeTests */,
+				92CCBACB2E51E17A00CBFCCE /* Mahinda CollegeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		92CCBAB02E51E17800CBFCCE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92CCBAC02E51E17A00CBFCCE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92CCBACA2E51E17A00CBFCCE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		92CCBAAE2E51E17800CBFCCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92CCBABE2E51E17A00CBFCCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92CCBAC82E51E17A00CBFCCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		92CCBAC42E51E17A00CBFCCE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 92CCBAB12E51E17800CBFCCE /* Mahinda College */;
+			targetProxy = 92CCBAC32E51E17A00CBFCCE /* PBXContainerItemProxy */;
+		};
+		92CCBACE2E51E17A00CBFCCE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 92CCBAB12E51E17800CBFCCE /* Mahinda College */;
+			targetProxy = 92CCBACD2E51E17A00CBFCCE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		92CCBAD42E51E17A00CBFCCE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		92CCBAD52E51E17A00CBFCCE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		92CCBAD72E51E17A00CBFCCE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Mahinda College/Preview Content\"";
+				DEVELOPMENT_TEAM = 8LN88S2WJ6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ravnduks.Mahinda-College";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		92CCBAD82E51E17A00CBFCCE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Mahinda College/Preview Content\"";
+				DEVELOPMENT_TEAM = 8LN88S2WJ6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ravnduks.Mahinda-College";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		92CCBADA2E51E17A00CBFCCE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8LN88S2WJ6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ravnduks.Mahinda-CollegeTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mahinda College.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mahinda College";
+			};
+			name = Debug;
+		};
+		92CCBADB2E51E17A00CBFCCE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8LN88S2WJ6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ravnduks.Mahinda-CollegeTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mahinda College.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mahinda College";
+			};
+			name = Release;
+		};
+		92CCBADD2E51E17A00CBFCCE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8LN88S2WJ6;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ravnduks.Mahinda-CollegeUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Mahinda College";
+			};
+			name = Debug;
+		};
+		92CCBADE2E51E17A00CBFCCE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8LN88S2WJ6;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ravnduks.Mahinda-CollegeUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Mahinda College";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		92CCBAAD2E51E17800CBFCCE /* Build configuration list for PBXProject "Mahinda College" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				92CCBAD42E51E17A00CBFCCE /* Debug */,
+				92CCBAD52E51E17A00CBFCCE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		92CCBAD62E51E17A00CBFCCE /* Build configuration list for PBXNativeTarget "Mahinda College" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				92CCBAD72E51E17A00CBFCCE /* Debug */,
+				92CCBAD82E51E17A00CBFCCE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		92CCBAD92E51E17A00CBFCCE /* Build configuration list for PBXNativeTarget "Mahinda CollegeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				92CCBADA2E51E17A00CBFCCE /* Debug */,
+				92CCBADB2E51E17A00CBFCCE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		92CCBADC2E51E17A00CBFCCE /* Build configuration list for PBXNativeTarget "Mahinda CollegeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				92CCBADD2E51E17A00CBFCCE /* Debug */,
+				92CCBADE2E51E17A00CBFCCE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 92CCBAAA2E51E17800CBFCCE /* Project object */;
+}
